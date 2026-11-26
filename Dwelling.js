@@ -6,8 +6,8 @@ class Dwelling {
       this.range = 0;
       this.rangeText = "";
     }
-    this.heat = randomRangeWithIncrements(0, 6000, 500);
-    this.cooling = randomRangeWithIncrements(0, 4000, 500);
+    this.heat = randomRangeWithIncrements(0, 4000, 500);
+    this.cooling = randomRangeWithIncrements(0, 5000, 500);
     this.pool = randomRangeWithIncrements(0, 3500, 250);
     this.inc = randomRangeWithIncrements(0, 2, 1);
     if (this.above > 45) {
